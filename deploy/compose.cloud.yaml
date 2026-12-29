@@ -1,0 +1,32 @@
+name: river-poker-cloud
+services:
+  poker:
+    build: .
+    environment:
+      RIVER_PUBLIC_URL: https://${RIVER_DOMAIN:?Set RIVER_DOMAIN in .env}
+      RIVER_HOST_KEY: ${RIVER_HOST_KEY:?Set a private RIVER_HOST_KEY in .env}
+      RIVER_TRUST_PROXY: "1"
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    init: true
+  caddy:
+    image: caddy:2-alpine
+    depends_on:
+      poker:
+        condition: service_healthy
+    environment:
+      RIVER_DOMAIN: ${RIVER_DOMAIN:?Set RIVER_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certs:/data
+      - config:/config
+    restart: unless-stopped
+volumes:
+  certs:
+  config:

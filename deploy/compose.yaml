@@ -1,0 +1,13 @@
+name: river-poker
+services:
+  poker:
+    build: .
+    environment:
+      RIVER_PUBLIC_URL: http://127.0.0.1:4180
+    ports:
+      - "127.0.0.1:4180:4180"
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    init: true

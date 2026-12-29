@@ -1,0 +1,353 @@
+@media (orientation: landscape) and (max-height: 520px) {
+  #app {
+    min-height: 265px;
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) clamp(178px, 25vw, 260px);
+  }
+  header {
+    grid-column: 1/-1;
+    min-height: 42px;
+    gap: 15px;
+    padding: env(safe-area-inset-top) max(15px, env(safe-area-inset-right)) 0
+      max(15px, env(safe-area-inset-left));
+  }
+  nav {
+    gap: 7px;
+  }
+  .brand {
+    font-size: 16px;
+  }
+  .blinds {
+    font-size: 14px;
+    gap: 5px;
+    padding-left: 12px;
+  }
+  .blinds span {
+    font-size: 11px;
+  }
+  nav i {
+    display: none;
+  }
+  nav button.nav-btn,
+  nav button.iconbtn {
+    font-size: 12px;
+    height: 31px;
+    padding: 0 8px;
+    gap: 5px;
+    border-radius: 6px;
+  }
+  nav button.iconbtn {
+    width: 31px;
+  }
+  main {
+    margin-left: env(safe-area-inset-left);
+  }
+  .arena {
+    width: min(96%, 209cqh);
+    height: min(99%, 77cqw);
+  }
+  .rail {
+    --rail: min(2.5cqw, 4.6cqh);
+    inset: 11% 3.5%;
+  }
+  .seat {
+    --head: min(8cqw, 13cqh);
+    font-size: clamp(10px, 1.96cqw, 13px);
+  }
+  .pos0 {
+    --head: min(8.2cqw, 13cqh);
+    --shift: calc(var(--head) * -1.16);
+    top: 85%;
+  }
+  .pos1,
+  .pos5 {
+    top: 74%;
+  }
+  .pos2,
+  .pos4 {
+    top: 22%;
+  }
+  .pos3 {
+    top: 12.6%;
+  }
+  .plate {
+    padding: 0.34em 0.48em;
+    gap: 0.4em;
+  }
+  .plate > span {
+    max-width: 40px;
+  }
+  .plate .stack,
+  .stamp,
+  .bet .stack:nth-child(3) {
+    display: none;
+  }
+  .portrait {
+    padding: 2px;
+  }
+  .bet {
+    gap: 0.27em;
+    font-size: 1em;
+  }
+  .bet .chips {
+    font-size: 1.25em;
+  }
+  .bet > span:not(.chips) {
+    padding: 0.18em 0.51em;
+  }
+  .pos1 .bet,
+  .pos2 .bet {
+    left: 126%;
+  }
+  .pos4 .bet,
+  .pos5 .bet {
+    right: 126%;
+  }
+  .pos2 .bet,
+  .pos4 .bet {
+    top: 72%;
+  }
+  .pos1 .bet,
+  .pos5 .bet {
+    top: 10%;
+  }
+  .pos3 .bet {
+    left: 126%;
+    bottom: 11%;
+  }
+  .pos0 .bet {
+    left: 67%;
+    bottom: calc(100% + 3.4cqh);
+  }
+  .pos0 .tag {
+    font-size: 1em;
+    padding: 0.22em 0.7em;
+    left: 224%;
+  }
+  .winner:not(.pos0) .tag {
+    top: 99%;
+    padding: 0.18em 0.4em;
+  }
+  .dealer {
+    font-size: 1em;
+    left: -3%;
+  }
+  .middle {
+    --card: min(8.2cqw, 13.8cqh);
+  }
+  .pot {
+    font-size: clamp(10px, 2cqw, 14px);
+    bottom: calc(100% + 1.55cqh);
+  }
+  .pot .chips {
+    font-size: 1.4em;
+  }
+  .pot b:not(.stack) {
+    font-size: 1.5em;
+  }
+  #meta,
+  #tools {
+    height: 26px;
+    bottom: 5px;
+  }
+  #meta {
+    gap: 5px;
+    font-size: 11px;
+    left: 10px;
+  }
+  #meta span:last-child,
+  #meta i:nth-last-child(2) {
+    display: none;
+  }
+  #tools {
+    right: 8px;
+  }
+  .logbtn {
+    height: 27px;
+    padding: 0 8px;
+    gap: 4px;
+    font-size: 11px;
+  }
+  footer {
+    min-height: 0;
+    overflow-y: auto;
+    padding: 9px max(env(safe-area-inset-right), 11px) max(env(safe-area-inset-bottom), 12px) 11px;
+    border-top: none;
+    border-left: 1px solid #b9905761;
+    box-shadow: -6px 0 22px #11080455;
+  }
+  .actions,
+  .actgroup,
+  .thinking,
+  .results,
+  .replay {
+    flex-direction: column;
+    gap: clamp(6px, 2.6dvh, 13px);
+    width: 100%;
+  }
+  .sizing,
+  .actgroup {
+    flex: none;
+    width: 100%;
+  }
+  .sizing {
+    gap: 9px;
+  }
+  .quick {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 5px;
+  }
+  .quick button {
+    grid-column: span 2;
+    height: clamp(22px, 8.2dvh, 37px);
+    font-size: 12px;
+  }
+  .quick button:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+  .slider {
+    display: grid;
+    grid-template-columns: 30px 1fr 30px;
+    gap: 5px;
+  }
+  .slider input[type='range'] {
+    grid-column: 1/-1;
+    grid-row: 1;
+    margin: 6px 0;
+  }
+  .slider button {
+    height: 28px;
+    width: 28px;
+  }
+  .slider input[type='number'] {
+    grid-column: 2;
+    grid-row: 2;
+    width: 100%;
+    height: 28px;
+    font-size: 17px;
+  }
+  .actgroup button,
+  .actgroup button:first-child,
+  .actgroup button.goldBtn {
+    flex: none;
+    width: 100%;
+    height: clamp(30px, 12.6dvh, 60px);
+    font-size: 15px;
+    border-radius: 8px;
+  }
+  .actgroup button b {
+    font-size: 1.18em;
+  }
+  .replay .scrub {
+    width: 100%;
+    flex: none;
+    font-size: 13px;
+    gap: 8px;
+    overflow-wrap: anywhere;
+  }
+  .transport {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    gap: 6px;
+  }
+  .transport button:last-child {
+    grid-column: 1/-1;
+  }
+  .transport button,
+  .transport .goldBtn {
+    font-size: 12px;
+    padding: 0;
+    height: 33px;
+    min-width: 0;
+  }
+  .thinking,
+  .results {
+    font-size: 14px;
+    text-align: center;
+    overflow-wrap: anywhere;
+  }
+  .results .goldBtn,
+  .results .light,
+  .thinking .light {
+    width: 100%;
+    font-size: 14px;
+    min-width: 0;
+    height: 38px;
+  }
+  .results div {
+    max-width: 100%;
+  }
+  @container (max-width:520px) {
+    .plate {
+      font-size: 10px;
+      padding: 0.3em 0.37em;
+      gap: 0.22em;
+    }
+    .plate > span {
+      max-width: 31px;
+    }
+    .bet .chips {
+      display: none;
+    }
+    .pos0 .tag {
+      left: 228%;
+    }
+    .pos2 .bet,
+    .pos4 .bet {
+      top: 60%;
+    }
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) and (max-width: 740px) {
+  nav .nav-btn:not(.lan-btn) span,
+  .blinds {
+    display: none;
+  }
+  nav .nav-btn:not(.lan-btn) {
+    width: 31px;
+  }
+}
+@media (orientation: landscape) and (max-height: 350px) {
+  header {
+    min-height: 36px;
+  }
+  .quick button {
+    height: 22px;
+  }
+  .sizing,
+  .actgroup,
+  .actions {
+    gap: 6px;
+  }
+  .actgroup button,
+  .actgroup button:first-child,
+  .actgroup button.goldBtn {
+    height: 10.9dvh;
+    font-size: 13px;
+  }
+  .slider button,
+  .slider input[type='number'] {
+    height: 24px;
+  }
+  .slider {
+    gap: 2px;
+  }
+  .plate {
+    font-size: 10px;
+  }
+  .bet {
+    font-size: 10px;
+  }
+  .bet .chips,
+  .winner .tag {
+    display: none;
+  }
+  #meta {
+    font-size: 10px;
+  }
+  .results > svg {
+    display: none;
+  }
+}

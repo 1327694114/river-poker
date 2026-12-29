@@ -1,0 +1,244 @@
+{
+  "name": "River Poker · All-in",
+  "version": 2,
+  "format": {
+    "codec": "mp3",
+    "sampleRate": 24000,
+    "channels": 1,
+    "kbps": 80
+  },
+  "production": "前两句为电影国语版对白，其余 11 句使用 VoiceStudio Pro MLX / Qwen3-TTS VoiceDesign 合成。",
+  "phrases": {
+    "allShove": [
+      "梭哈",
+      "梭哈！"
+    ],
+    "bankDraft": [
+      "三千万本票",
+      "我这里有一张瑞士乐斯银行的本票，价值三千万美金。"
+    ],
+    "betItAll": [
+      "I bet it all",
+      "I bet it all!"
+    ],
+    "allIn": [
+      "All in",
+      "All in."
+    ],
+    "takeAll": [
+      "我全都要",
+      "我全都要！"
+    ],
+    "noBullet": [
+      "没有子弹",
+      "我赌你的枪里没有子弹！"
+    ],
+    "noMoreShove": [
+      "不许梭哈",
+      "不再容许别人，在我面前说梭哈！"
+    ],
+    "noPair": [
+      "没有对子",
+      "我赌你的手里，没有对子！"
+    ],
+    "allMyChips": [
+      "全部家当",
+      "这一把，赌上我的全部家当！"
+    ],
+    "afterHours": [
+      "赢了输了",
+      "赢了会所嫩模，输了下海干活！"
+    ],
+    "shoveWisdom": [
+      "梭哈智慧",
+      "梭哈，是一种智慧！"
+    ],
+    "dareCall": [
+      "你敢跟？",
+      "你敢跟，我就敢埋！"
+    ],
+    "motorbike": [
+      "单车变摩托",
+      "这一把，单车变摩托！"
+    ]
+  },
+  "groups": [
+    {
+      "name": "霸气梭哈",
+      "ids": [
+        "allShove",
+        "bankDraft",
+        "betItAll",
+        "allIn"
+      ]
+    },
+    {
+      "name": "搞笑挑衅",
+      "ids": [
+        "takeAll",
+        "noBullet",
+        "noMoreShove"
+      ]
+    },
+    {
+      "name": "原创喊话",
+      "ids": [
+        "noPair",
+        "allMyChips",
+        "afterHours",
+        "shoveWisdom",
+        "dareCall",
+        "motorbike"
+      ]
+    }
+  ],
+  "clips": [
+    {
+      "id": "allShove",
+      "file": "mp3/allShove.mp3",
+      "language": "zh-CN",
+      "durationMs": 611,
+      "category": "霸气梭哈",
+      "delivery": "喝令",
+      "source": "电影国语版对白",
+      "lufs": -17.99,
+      "truePeakDb": -4.25,
+      "film": "赌侠Ⅱ之上海滩赌圣",
+      "sourceUrl": "https://www.bilibili.com/video/BV18VBYBTEam/?t=106"
+    },
+    {
+      "id": "bankDraft",
+      "file": "mp3/bankDraft.mp3",
+      "language": "zh-CN",
+      "durationMs": 3592,
+      "category": "霸气梭哈",
+      "delivery": "亮本票",
+      "source": "电影国语版对白",
+      "lufs": -18.03,
+      "truePeakDb": -2.2,
+      "film": "赌神",
+      "sourceUrl": "https://www.bilibili.com/video/BV1BhxKeTEow/?t=106"
+    },
+    {
+      "id": "betItAll",
+      "file": "mp3/betItAll.mp3",
+      "language": "en",
+      "durationMs": 2107,
+      "category": "霸气梭哈",
+      "delivery": "重音收尾",
+      "source": "影视台词重配",
+      "lufs": -19.67,
+      "truePeakDb": -1.59
+    },
+    {
+      "id": "allIn",
+      "file": "mp3/allIn.mp3",
+      "language": "en",
+      "durationMs": 992,
+      "category": "霸气梭哈",
+      "delivery": "冷声",
+      "source": "影视台词重配",
+      "lufs": -18.17,
+      "truePeakDb": -3.48
+    },
+    {
+      "id": "takeAll",
+      "file": "mp3/takeAll.mp3",
+      "language": "zh-CN",
+      "durationMs": 1377,
+      "category": "搞笑挑衅",
+      "delivery": "豪横",
+      "source": "影视台词重配",
+      "lufs": -18.06,
+      "truePeakDb": -4.61
+    },
+    {
+      "id": "noBullet",
+      "file": "mp3/noBullet.mp3",
+      "language": "zh-CN",
+      "durationMs": 2377,
+      "category": "搞笑挑衅",
+      "delivery": "冷面挑衅",
+      "source": "影视台词重配",
+      "lufs": -17.99,
+      "truePeakDb": -4.12
+    },
+    {
+      "id": "noMoreShove",
+      "file": "mp3/noMoreShove.mp3",
+      "language": "zh-CN",
+      "durationMs": 3072,
+      "category": "搞笑挑衅",
+      "delivery": "抢戏",
+      "source": "影视台词重配",
+      "lufs": -17.95,
+      "truePeakDb": -3.11
+    },
+    {
+      "id": "noPair",
+      "file": "mp3/noPair.mp3",
+      "language": "zh-CN",
+      "durationMs": 2467,
+      "category": "原创喊话",
+      "delivery": "冷面回击",
+      "source": "原创台词",
+      "lufs": -17.97,
+      "truePeakDb": -3.0
+    },
+    {
+      "id": "allMyChips",
+      "file": "mp3/allMyChips.mp3",
+      "language": "zh-CN",
+      "durationMs": 2647,
+      "category": "原创喊话",
+      "delivery": "背水一战",
+      "source": "原创台词",
+      "lufs": -18.02,
+      "truePeakDb": -2.53
+    },
+    {
+      "id": "afterHours",
+      "file": "mp3/afterHours.mp3",
+      "language": "zh-CN",
+      "durationMs": 2412,
+      "category": "原创喊话",
+      "delivery": "打趣",
+      "source": "原创台词",
+      "lufs": -18.03,
+      "truePeakDb": -1.83
+    },
+    {
+      "id": "shoveWisdom",
+      "file": "mp3/shoveWisdom.mp3",
+      "language": "zh-CN",
+      "durationMs": 2087,
+      "category": "原创喊话",
+      "delivery": "一本正经",
+      "source": "原创台词",
+      "lufs": -18.17,
+      "truePeakDb": -3.82
+    },
+    {
+      "id": "dareCall",
+      "file": "mp3/dareCall.mp3",
+      "language": "zh-CN",
+      "durationMs": 1781,
+      "category": "原创喊话",
+      "delivery": "反挑衅",
+      "source": "原创台词",
+      "lufs": -18.01,
+      "truePeakDb": -2.85
+    },
+    {
+      "id": "motorbike",
+      "file": "mp3/motorbike.mp3",
+      "language": "zh-CN",
+      "durationMs": 1687,
+      "category": "原创喊话",
+      "delivery": "搏一把",
+      "source": "原创台词",
+      "lufs": -18.0,
+      "truePeakDb": -3.06
+    }
+  ]
+}

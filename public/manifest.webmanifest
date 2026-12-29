@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "name": "River Poker · 德州扑克",
+  "short_name": "River Poker",
+  "description": "与电脑对战、复盘牌局，或邀请朋友在同一 Wi-Fi 下扫码入座。",
+  "lang": "zh-CN",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1a1411",
+  "background_color": "#181310",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "./icons/river-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/river-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

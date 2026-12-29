@@ -1,0 +1,499 @@
+@import './landscape.css';
+.lan-btn {
+  color: #ffda94;
+  background: #5d3e204d;
+  border-color: #b88b4866;
+}
+#network.large {
+  width: min(94vw, 680px);
+}
+.lan-tabs,
+.lan-bottom,
+.invite-link,
+.lan-seat {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.lan-tabs {
+  background: #17130f;
+  padding: 5px;
+  border-radius: 12px;
+  gap: 4px;
+  margin-bottom: 19px;
+}
+.lan-tabs button {
+  height: 39px;
+  flex: 1;
+  font-size: 15px;
+  color: #bba98d;
+  border-radius: 8px;
+}
+.lan-tabs .selected {
+  background: #4a3929;
+  color: var(--gold);
+}
+.lan-form label,
+.invite {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+  color: #dbc49f;
+}
+.lan-form input,
+.lan-form select,
+.invite input,
+.invite select {
+  border: 1px solid #69523a;
+  border-radius: 8px;
+  background: #16120f;
+  font-size: 16px;
+  padding: 10px 12px;
+  width: 100%;
+  color: var(--cream);
+  min-width: 0;
+}
+.lan-form input {
+  height: 45px;
+}
+.lan-form label,
+.lan-form .options {
+  min-width: 0;
+  margin-bottom: 12px;
+}
+.lan-form .options {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: 0.88fr 1.2fr 1.1fr;
+}
+.lan-form .options label {
+  margin-bottom: 0;
+}
+.lan-form .options select {
+  padding-inline: 6px;
+  font-family: inherit;
+  font-size: 14px;
+  height: 41px;
+}
+#network .lan-msg {
+  color: #ffbb79;
+  font-size: 14px;
+  margin: 6px 0;
+}
+#network .lan-msg:empty {
+  display: none;
+}
+.lan-grid {
+  display: grid;
+  grid-template-columns: 42% 1fr;
+  align-items: center;
+  gap: 26px;
+  margin-bottom: 16px;
+}
+.invite {
+  align-items: center;
+  border-radius: 14px;
+  border: 1px solid #e9ba772e;
+  background: #17120f8a;
+  padding: 16px;
+}
+.invite-qr {
+  width: min(100%, 202px);
+  aspect-ratio: 1;
+  display: block;
+  border-radius: 9px;
+  background: white;
+}
+.invite-link {
+  gap: 4px;
+  width: 100%;
+}
+.invite input {
+  font-size: 12px;
+  color: #dbc49f;
+  padding: 8px;
+}
+.invite-link button {
+  width: 33px;
+  height: 33px;
+  flex-shrink: 0;
+  padding: 0;
+}
+.invite select {
+  font-size: 13px;
+}
+.lan-roster {
+  min-width: 0;
+}
+.lan-roster p {
+  margin-bottom: 6px;
+}
+.lan-seat {
+  --head: 36px;
+  min-height: 48px;
+  border-bottom: 1px solid #ffdcad1a;
+  font-size: 14px;
+  gap: 9px;
+}
+.lan-seat b {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.lan-seat em {
+  font-size: 11px;
+  font-style: normal;
+  color: #9bdec1;
+}
+.lan-seat svg {
+  width: 17px;
+  height: 17px;
+  color: #e9b65e;
+}
+.lan-seat small {
+  color: #96e1c6;
+  margin-left: auto;
+  white-space: nowrap;
+}
+.lan-seat .portrait {
+  padding: 2px;
+}
+.lan-seat.vacancy .portrait {
+  filter: grayscale(0.6);
+  opacity: 0.65;
+}
+.lan-seat.vacancy,
+.lan-seat.vacancy small {
+  color: #c8b495;
+}
+.lan-bottom {
+  justify-content: space-between;
+  padding-top: 13px;
+  border-top: 1px solid #efbf8233;
+}
+.lan-bottom b {
+  font-size: 14px;
+  color: var(--gold);
+}
+.lan-bottom .light {
+  font-size: 14px;
+}
+#turn-clock {
+  position: absolute;
+  z-index: 3;
+  top: -8%;
+  left: -20%;
+  font: 600 max(0.96em, 13px)/1 var(--digits);
+  border-radius: 20px;
+  padding: 4px 7px;
+  background: #ffd582;
+  color: #271c10;
+  box-shadow: 0 2px 4px #0009;
+}
+.online .lan-btn span {
+  display: inline;
+}
+.online .thinking {
+  max-width: 100%;
+}
+.online .thinking span {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) and (orientation: portrait) {
+  .lan-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .invite {
+    display: grid;
+    grid-template-columns: min(36vw, 158px) 1fr;
+    gap: 6px;
+    padding: 10px;
+  }
+  .invite-qr {
+    grid-row: 1/4;
+  }
+  .invite-link {
+    display: flex;
+    flex-direction: column;
+  }
+  .invite-link button {
+    width: 100%;
+  }
+  .invite-link button:after {
+    content: '复制链接';
+    font-size: 12px;
+  }
+  .lan-seat {
+    min-height: 40px;
+    --head: 31px;
+  }
+  .lan-form .options {
+    gap: 6px;
+  }
+  .lan-form .options select {
+    font-size: 13px;
+    padding-inline: 2px;
+  }
+  .lan-tabs button {
+    font-size: 14px;
+  }
+  .lan-bottom .goldBtn {
+    font-size: 14px;
+    height: 40px;
+  }
+  .online .lan-btn {
+    width: auto;
+    padding: 0 8px;
+    font-size: 13px;
+  }
+  .online .lan-btn svg {
+    display: none;
+  }
+  #turn-clock {
+    padding: 3px 5px;
+  }
+  .online .thinking {
+    font-size: 14px;
+  }
+  .online .thinking .light {
+    flex-shrink: 0;
+    padding-inline: 6px;
+  }
+}
+@media (max-width: 430px) {
+  .brand {
+    font-size: 3.65vw;
+    gap: 2px;
+  }
+  .brand img {
+    width: 1.65em;
+  }
+  header {
+    padding-inline: 3vw;
+    gap: 5px;
+  }
+  nav {
+    gap: 3px;
+  }
+  .online .brand span {
+    display: none;
+  }
+  .online .results {
+    font-size: 13px;
+  }
+}
+@media (max-width: 365px) {
+  .brand span {
+    display: none;
+  }
+  .nav-btn {
+    width: 31px;
+  }
+  .online .iconbtn {
+    width: 26px;
+  }
+  .lan-bottom {
+    gap: 4px;
+  }
+  .lan-bottom button {
+    padding-inline: 9px;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  #network {
+    max-height: 96dvh;
+  }
+  #network .dialog-head {
+    padding: 6px 12px;
+  }
+  #network .dialog-head h2 {
+    font-size: 16px;
+  }
+  #network .dialog-body {
+    padding: 8px 14px;
+  }
+  .lan-grid {
+    margin-bottom: 6px;
+    gap: 14px;
+    grid-template-columns: 42% 1fr;
+  }
+  .lan-roster {
+    align-self: center;
+  }
+  .lan-seat {
+    min-height: clamp(26px, 9.5dvh, 43px);
+    --head: clamp(21px, 7dvh, 34px);
+    font-size: 12px;
+  }
+  .lan-roster p {
+    font-size: 12px;
+    margin: 0;
+  }
+  .invite-qr {
+    width: min(100%, 42dvh);
+  }
+  .invite {
+    padding: 6px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .invite input,
+  .invite button {
+    height: 27px;
+  }
+  .lan-bottom {
+    padding-top: 5px;
+  }
+  .lan-bottom button.light,
+  .lan-bottom button.goldBtn {
+    font-size: 13px;
+    height: 32px;
+  }
+  .lan-form label,
+  .lan-form .options {
+    margin-bottom: 7px;
+    gap: 4px;
+  }
+  .lan-form .options select,
+  .lan-form input {
+    height: 34px;
+  }
+  .lan-form p {
+    font-size: 12px;
+    margin-bottom: 0;
+  }
+  .lan-form .goldBtn {
+    height: 36px;
+  }
+  .lan-tabs {
+    margin-bottom: 7px;
+    padding: 2px;
+  }
+  .lan-tabs button {
+    height: 30px;
+    font-size: 13px;
+  }
+  .handover > div {
+    padding: 12px;
+  }
+  .handover .portrait {
+    --head: 56px;
+    margin-bottom: 10px;
+  }
+  .handover h1 {
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 520px) {
+  #turn-clock {
+    font-size: 11px;
+    top: -19%;
+    left: -37%;
+    padding: 2px 4px;
+  }
+  .seat .plate {
+    gap: 4px;
+  }
+  .seat .plate > span {
+    max-width: 31px;
+    text-align: center;
+  }
+  .seat .plate > span:only-child {
+    max-width: none;
+  }
+  .seat .plate strong {
+    font-size: 14px;
+  }
+  .pos3 #turn-clock {
+    top: 2%;
+    left: -65%;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .seat .dealer {
+    z-index: 3;
+    top: 22%;
+    left: -6%;
+  }
+  .pos4 .dealer,
+  .pos5 .dealer {
+    left: auto;
+    right: -6%;
+  }
+  .seat.turn .dealer {
+    top: 32%;
+  }
+  #tools {
+    right: 6px;
+    top: 5px;
+    bottom: auto;
+  }
+  .logbtn span {
+    display: none;
+  }
+  .pos0 .tag {
+    left: 222%;
+    top: 34%;
+    padding: 0.16em 0.48em;
+  }
+  .pos0 .bet {
+    bottom: calc(100% + 3.4cqh);
+  }
+  .seat .bet > span:not(.chips) {
+    padding: 0.15em 0.36em;
+  }
+  .pos0.winner .tag {
+    display: none;
+  }
+  .pos3 .bet {
+    bottom: 28%;
+    left: 134%;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) and (max-width: 630px) {
+  .pos1,
+  .pos5 {
+    top: 71%;
+  }
+  .pos1 .bet,
+  .pos5 .bet {
+    top: 12%;
+  }
+  .pos3 .bet {
+    bottom: 39%;
+  }
+  .pot {
+    gap: 4px;
+  }
+  .pot .chips {
+    display: none;
+  }
+  .pos0 .tag {
+    top: 75%;
+    left: 219%;
+  }
+  .seat .bet > span:not(.chips) {
+    padding: 0.12em 0.26em;
+  }
+  .plate > span {
+    position: relative;
+  }
+  .seat .plate {
+    padding: 0.21em 0.27em;
+  }
+}
+@media (orientation: portrait) and (min-width: 375px) and (max-width: 800px) {
+  body:not(.online) .lan-btn {
+    width: auto;
+    padding: 0 7px;
+    gap: 4px;
+  }
+  body:not(.online) .lan-btn:after {
+    content: '联机';
+    font-size: 12px;
+  }
+}

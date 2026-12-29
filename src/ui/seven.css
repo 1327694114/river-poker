@@ -1,0 +1,210 @@
+.portrait i.spade-player {
+  background-image: url('../assets/spade-player.svg');
+  background-size: cover;
+}
+.bank {
+  position: absolute;
+  z-index: 2;
+  bottom: calc(100% - var(--head) * 0.94);
+  left: 50%;
+  transform: translateX(-50%);
+  font: 600 max(11px, 1em)/1 var(--digits);
+  color: #ffe4d4;
+  padding: 0.13em 0.48em;
+  border: 1px solid #e39271;
+  background: #722c24;
+  border-radius: 1em;
+  white-space: nowrap;
+}
+.bank-record {
+  padding-block: 10px;
+  border-top: 1px solid #ffd28938;
+}
+.bank-record b {
+  color: #ffab87;
+}
+.bank-record h3 {
+  color: var(--gold);
+}
+.voice-count {
+  position: absolute;
+  right: calc(100% + 6px);
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  border: 1px solid #c08d4e;
+  border-radius: 1em;
+  padding: 0.25em 0.55em;
+  color: var(--gold);
+  background: #281b10;
+  font-size: 12px;
+}
+.lan-tabs.mode {
+  margin-bottom: 8px;
+  background: none;
+  padding: 0;
+}
+.lan-tabs.mode button {
+  border: 1px solid #69523a;
+}
+.lan-tabs.mode .selected {
+  border-color: #dbad69;
+}
+.invite small {
+  color: #e0c69c;
+}
+.invite strong {
+  font: 600 18px/1 var(--digits);
+  letter-spacing: 1px;
+  color: var(--gold);
+}
+#seats:has(.pos6) .pos3 {
+  left: 34%;
+}
+.pos6 {
+  left: 66%;
+  top: 13.5%;
+}
+.pos6 .pocket,
+.pos6 .pocket.shown {
+  left: auto;
+  right: 68%;
+}
+.seat.pos6 .dealer {
+  left: auto;
+  right: 3%;
+}
+.pos6 .speech {
+  left: 92%;
+  bottom: 51%;
+  translate: 0;
+}
+.pos6 .speech:after {
+  display: none;
+}
+#seats:has(.pos6) :is(.pos3, .pos6) .bet {
+  left: 50%;
+  top: 101%;
+  bottom: auto;
+  transform: translateX(-50%);
+}
+.pos6 .bet {
+  flex-direction: row-reverse;
+}
+@media (max-width: 800px) and (min-height: 521px), (orientation: portrait) {
+  #seats:has(.pos6) .seat:not(.pos0) {
+    --head: min(11.5cqw, 8.2cqh);
+  }
+  #seats:has(.pos6) :is(.pos3, .pos6) {
+    top: 10.5%;
+  }
+  #seats:has(.pos6) :is(.pos2, .pos4) {
+    top: 26.5%;
+  }
+  #seats:has(.pos6) :is(.pos3, .pos6) .bet {
+    top: 103%;
+  }
+  #seats:has(.pos6) .pos3 {
+    left: 30%;
+  }
+  #seats:has(.pos6) .pos6 {
+    left: 70%;
+  }
+  #seats:has(.pos6) :is(.pos3, .pos6) .pocket.shown {
+    --card: calc(var(--head) * 0.6);
+  }
+  #seats:has(.pos6) :is(.pos3, .pos6, .pos2, .pos4) .bet .chips {
+    display: none;
+  }
+  #seats:has(.pos6) :is(.pos2, .pos4) .bet {
+    top: 98%;
+  }
+  #seats:has(.pos6) .pos2 .bet {
+    left: 47%;
+  }
+  #seats:has(.pos6) .pos4 .bet {
+    left: 53%;
+  }
+  .winner:not(.pos0) .tag svg {
+    display: none;
+  }
+  .winner:not(.pos0) .tag {
+    padding: 0.1em 0.4em;
+  }
+  .seat:is(.pos1, .pos5, .pos2, .pos4) .speech {
+    bottom: 38%;
+    translate: 0;
+    max-width: 35cqw;
+  }
+  .seat:is(.pos1, .pos2) .speech {
+    left: 100%;
+  }
+  .seat:is(.pos5, .pos4) .speech {
+    left: auto;
+    right: 100%;
+  }
+  .seat:is(.pos1, .pos5, .pos2, .pos4) .speech:after {
+    display: none;
+  }
+  #seats:has(.pos6) .plate span {
+    max-width: 3em;
+    flex-shrink: 1;
+  }
+  #seats:has(.pos6) .plate {
+    min-width: 100%;
+    max-width: 26cqw;
+  }
+  #seats:has(.pos6) :is(.pos3, .pos6) .speech {
+    bottom: 46%;
+    max-width: 19cqw;
+    white-space: normal;
+  }
+  #seats:has(.pos6) :is(.pos3, .pos6) .speech:before {
+    white-space: normal;
+  }
+}
+@media (orientation: landscape) and (max-height: 520px) {
+  .pos6 {
+    top: 12.6%;
+  }
+  #seats:has(.pos6) .seat:not(.pos0) {
+    --head: min(7.4cqw, 12cqh);
+  }
+  #seats:has(.pos6) :is(.pos2, .pos4) {
+    top: 27%;
+  }
+  #seats:has(.pos6) :is(.pos2, .pos4) .bet {
+    top: 104%;
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+  }
+  #seats:has(.pos6) :is(.pos3, .pos6) .bet {
+    top: 108%;
+  }
+  #seats:has(.pos6) .bet .chips {
+    display: none;
+  }
+  .seat .bank {
+    padding: 0.01em 0.3em;
+    transform-origin: bottom center;
+    transform: translateX(-50%) scale(0.83);
+  }
+  .pos6 .speech {
+    bottom: 11%;
+    left: 105%;
+  }
+  .voice-count {
+    left: 0;
+    right: var(--bar);
+    text-align: center;
+    pointer-events: none;
+    z-index: 1;
+    background: none;
+    border: 0;
+    padding: 0;
+  }
+  .voice-count:not([hidden]) + .voice-bar .voice-quick > * {
+    visibility: hidden;
+  }
+}

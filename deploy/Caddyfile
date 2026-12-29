@@ -1,0 +1,6 @@
+{$RIVER_DOMAIN} {
+	encode zstd gzip
+	reverse_proxy poker:4180 {
+		header_up X-Real-IP {remote_host}
+	}
+}
